@@ -37,6 +37,17 @@ def parse_frontmatter(text: str, path: Path) -> dict[str, str]:
             fail(f"{path}: missing {required}")
     return fields
 
+
+def bundle_sha256(directory: Path) -> str:
+    digest = hashlib.sha256()
+    for path in sorted(candidate for candidate in directory.rglob("*") if candidate.is_file()):
+        relative = path.relative_to(directory).as_posix().encode("utf-8")
+        digest.update(len(relative).to_bytes(4, "big"))
+        digest.update(relative)
+        digest.update(path.read_bytes())
+    return digest.hexdigest()
+
+
 def main() -> int:
     entries = json.loads(MANIFEST.read_text(encoding="utf-8"))["skills"]
     declared = {item["name"]: item for item in entries}
@@ -54,6 +65,8 @@ def main() -> int:
         got = hashlib.sha256(text.encode("utf-8")).hexdigest()
         if got != item["tap_sha256"]:
             fail(f"{path}: tap_sha256 mismatch")
+        if bundle_sha256(directory) != item["tap_bundle_sha256"]:
+            fail(f"{directory}: tap_bundle_sha256 mismatch")
         for candidate in directory.rglob("*"):
             if not candidate.is_file():
                 continue

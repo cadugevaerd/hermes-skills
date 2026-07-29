@@ -16,210 +16,270 @@
       "source_path": "plugins/backlog/skills/backlog/SKILL.md",
       "source_sha256": "a73b77443465689cf54664aa079985642753868ba9df62e7d8da0f7a3693371c",
       "tap_sha256": "a73b77443465689cf54664aa079985642753868ba9df62e7d8da0f7a3693371c",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "39b469f1f8d5b3c05c4c63e9c9d6a4c0427c1624de8a59d29d6d90d00946fa55",
+      "tap_bundle_sha256": "39b469f1f8d5b3c05c4c63e9c9d6a4c0427c1624de8a59d29d6d90d00946fa55"
     },
     {
       "name": "backlog-add",
       "source_path": "plugins/backlog/skills/backlog-add/SKILL.md",
       "source_sha256": "1b7567000166228a2f298bce3e2a46abd4754f4f93a20368641ddd9f7b426142",
       "tap_sha256": "1b7567000166228a2f298bce3e2a46abd4754f4f93a20368641ddd9f7b426142",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "6ac57e282b495190403c185f9de26d8d17495032297d60ae03488b8270c9cecd",
+      "tap_bundle_sha256": "6ac57e282b495190403c185f9de26d8d17495032297d60ae03488b8270c9cecd"
     },
     {
       "name": "backlog-archive",
       "source_path": "plugins/backlog/skills/backlog-archive/SKILL.md",
       "source_sha256": "d66c199e3cd8b87024ffe3c3abc7e22728e457de8607bce84e40d9cabd4b7d7c",
       "tap_sha256": "d66c199e3cd8b87024ffe3c3abc7e22728e457de8607bce84e40d9cabd4b7d7c",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "553e6d68b85c7a0aa202e78e77a5b133d09f056c4e175241b42e68b291ff8594",
+      "tap_bundle_sha256": "553e6d68b85c7a0aa202e78e77a5b133d09f056c4e175241b42e68b291ff8594"
     },
     {
       "name": "backlog-consolidado",
       "source_path": "plugins/backlog/skills/backlog-consolidado/SKILL.md",
       "source_sha256": "6581ff3c876ef3297804ccdb4da1f82b166844736c2cfabe83279f9e8454960b",
       "tap_sha256": "6581ff3c876ef3297804ccdb4da1f82b166844736c2cfabe83279f9e8454960b",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "8eb9491dbce755ff9b5ee1d0ebed895b7e66d8a98ebd671722e633d84e9b6b8a",
+      "tap_bundle_sha256": "8eb9491dbce755ff9b5ee1d0ebed895b7e66d8a98ebd671722e633d84e9b6b8a"
     },
     {
       "name": "backlog-context",
       "source_path": "plugins/backlog/skills/backlog-context/SKILL.md",
       "source_sha256": "9310a5136d5373bc38c4b6076fdbe8e6ef53f4e289c32f7ccaea239d09656273",
       "tap_sha256": "9310a5136d5373bc38c4b6076fdbe8e6ef53f4e289c32f7ccaea239d09656273",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "80fb13ac70c17474cb0f583beee81adbd5364876e2bb4b97e175685cd6d7c46f",
+      "tap_bundle_sha256": "80fb13ac70c17474cb0f583beee81adbd5364876e2bb4b97e175685cd6d7c46f"
     },
     {
       "name": "backlog-doctor",
       "source_path": "plugins/backlog/skills/backlog-doctor/SKILL.md",
       "source_sha256": "c1be3817ea6741a6a86b71b07b027e8b4d776ed5aec967f97d33ebd6519960f8",
       "tap_sha256": "c1be3817ea6741a6a86b71b07b027e8b4d776ed5aec967f97d33ebd6519960f8",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "34e170b7166cf0006bf2b8d998f92f14f851df027f86ab4f89415dc08a848704",
+      "tap_bundle_sha256": "34e170b7166cf0006bf2b8d998f92f14f851df027f86ab4f89415dc08a848704"
     },
     {
       "name": "backlog-edit",
       "source_path": "plugins/backlog/skills/backlog-edit/SKILL.md",
       "source_sha256": "0832a29ee3dd88827883a3bee078db93e3a55bf6247732cb922e07f1a46af712",
       "tap_sha256": "0832a29ee3dd88827883a3bee078db93e3a55bf6247732cb922e07f1a46af712",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "c4a6c7581d403c19410acee531f01a64695d5fef517b5265257c09cfdca5c13d",
+      "tap_bundle_sha256": "c4a6c7581d403c19410acee531f01a64695d5fef517b5265257c09cfdca5c13d"
     },
     {
       "name": "backlog-export",
       "source_path": "plugins/backlog/skills/backlog-export/SKILL.md",
       "source_sha256": "543b1c5338e028909bf98ff5024d298e7d4c1c566df02fbd74c5f85fc85f9392",
       "tap_sha256": "543b1c5338e028909bf98ff5024d298e7d4c1c566df02fbd74c5f85fc85f9392",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "8f71bd3e680792d2223b28d8cc871039153e46b3ecde1ac69e6c3122363e766b",
+      "tap_bundle_sha256": "8f71bd3e680792d2223b28d8cc871039153e46b3ecde1ac69e6c3122363e766b"
     },
     {
       "name": "backlog-format",
       "source_path": "plugins/backlog/skills/backlog-format/SKILL.md",
       "source_sha256": "7045483458b4c9561c2bb3c13986b5674024e76e79ea866bc4751d8d1417ecb7",
       "tap_sha256": "7045483458b4c9561c2bb3c13986b5674024e76e79ea866bc4751d8d1417ecb7",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "8dd61349b0c0d9060be83ca5aab07a17a1345f2539a5ad19c7a637482ef45f12",
+      "tap_bundle_sha256": "8dd61349b0c0d9060be83ca5aab07a17a1345f2539a5ad19c7a637482ef45f12"
     },
     {
       "name": "backlog-import",
       "source_path": "plugins/backlog/skills/backlog-import/SKILL.md",
       "source_sha256": "75517c391531d9d46a906eacbf19ae76f886055f276b750e87793b5e672c73d9",
       "tap_sha256": "75517c391531d9d46a906eacbf19ae76f886055f276b750e87793b5e672c73d9",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "826b6495c22230259e9b6074145ed2d06534feb9e31a99314bb967395b74e9bc",
+      "tap_bundle_sha256": "826b6495c22230259e9b6074145ed2d06534feb9e31a99314bb967395b74e9bc"
     },
     {
       "name": "backlog-init",
       "source_path": "plugins/backlog/skills/backlog-init/SKILL.md",
       "source_sha256": "9ee8d9157b696e28b25ad6eae2354df62d070be37944ab63123d57d709b01819",
       "tap_sha256": "9ee8d9157b696e28b25ad6eae2354df62d070be37944ab63123d57d709b01819",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "0994f32655ca3f26733ea16b3376e92f915d465b570a07262b8cd5f0a8705ed5",
+      "tap_bundle_sha256": "0994f32655ca3f26733ea16b3376e92f915d465b570a07262b8cd5f0a8705ed5"
     },
     {
       "name": "backlog-list",
       "source_path": "plugins/backlog/skills/backlog-list/SKILL.md",
       "source_sha256": "dee1c8651c17e499978fddb53f791b7a856dfa1eee8f5ce3ffa74c63ca5129ee",
       "tap_sha256": "d99aee808c450e71a7145d70d34693dae2737a62de81f6443ac80b4aff88bfbe",
-      "adapted": true
+      "adapted": true,
+      "source_bundle_sha256": "7711c33b071de1a9a083364b4db429f00e1966aeb1c4092fcde0b163bc2600c8",
+      "tap_bundle_sha256": "762bbd2c642a4d7cc06dc75620e89245cbdfcc63d8885edcb7c5f11b4fc48648"
     },
     {
       "name": "backlog-merge",
       "source_path": "plugins/backlog/skills/backlog-merge/SKILL.md",
       "source_sha256": "cb10a3b8cc6644095b99c009018e25d85253c86b49e00a64bd0357ad09afb3b2",
       "tap_sha256": "cb10a3b8cc6644095b99c009018e25d85253c86b49e00a64bd0357ad09afb3b2",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "5eff6ce98b44780511120fe4be5cddf6788cd561ea35905d5a8e697f6456a332",
+      "tap_bundle_sha256": "5eff6ce98b44780511120fe4be5cddf6788cd561ea35905d5a8e697f6456a332"
     },
     {
       "name": "backlog-reconcile-status",
       "source_path": "plugins/backlog/skills/backlog-reconcile-status/SKILL.md",
       "source_sha256": "b900cbd3d4d78143ba5fc716f0d9ba495c7faee57dbf19311b1362c21920bf57",
       "tap_sha256": "b900cbd3d4d78143ba5fc716f0d9ba495c7faee57dbf19311b1362c21920bf57",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "9fad5d5bbbe253bb8439a15e94abbe4baebdd820bf15a5fe7aeeca097b9d6fdc",
+      "tap_bundle_sha256": "9fad5d5bbbe253bb8439a15e94abbe4baebdd820bf15a5fe7aeeca097b9d6fdc"
     },
     {
       "name": "backlog-todo",
       "source_path": "plugins/backlog/skills/backlog-todo/SKILL.md",
       "source_sha256": "09474b5bf5e76ede7ebf5bb43b66561a6c588786f3869e17411d507afa4dea80",
       "tap_sha256": "09474b5bf5e76ede7ebf5bb43b66561a6c588786f3869e17411d507afa4dea80",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "908a2f0dd11889416f4490d45e1d33f96e17f06eace04a30e29cb9d968c85b20",
+      "tap_bundle_sha256": "908a2f0dd11889416f4490d45e1d33f96e17f06eace04a30e29cb9d968c85b20"
     },
     {
       "name": "backlog-transition",
       "source_path": "plugins/backlog/skills/backlog-transition/SKILL.md",
       "source_sha256": "83f2a03ed6b8e5534b1e21becbcd416fb3efc7300fa9ae210a1d53dcbc5e7e7e",
       "tap_sha256": "83f2a03ed6b8e5534b1e21becbcd416fb3efc7300fa9ae210a1d53dcbc5e7e7e",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "feb1dff6d8e6b7ffde5032ce5f91a964c7ce8c3d8b6692f31e506efd04e5c7db",
+      "tap_bundle_sha256": "feb1dff6d8e6b7ffde5032ce5f91a964c7ce8c3d8b6692f31e506efd04e5c7db"
     },
     {
       "name": "backlog-update",
       "source_path": "plugins/backlog/skills/backlog-update/SKILL.md",
       "source_sha256": "329d1cf59230ffb5178e4096ef1ca562b0fb2de893da9d3bdd79227c9e3c9cbb",
       "tap_sha256": "f63b682141b1f5801e5bda3b0264cff69839ded9a88757cc912add3c975e72be",
-      "adapted": true
+      "adapted": true,
+      "source_bundle_sha256": "8831ed8796d79f208104270735e7d472990bcd4ef898d01fef51bd10c2d32529",
+      "tap_bundle_sha256": "d1e31e13c4cb8ab1529de5aee2b3698b6d18f3dc5ecc94b2a6729182c7c54d8a"
     },
     {
       "name": "code-debug",
       "source_path": "plugins/code-debug/skills/code-debug/SKILL.md",
       "source_sha256": "fe57dbc02dde03071f7bb20da57b41f7122f01431a8df0d1baaf6e354b2ec32e",
       "tap_sha256": "fe57dbc02dde03071f7bb20da57b41f7122f01431a8df0d1baaf6e354b2ec32e",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "c3560696ade90ae8ff83c0aeb06eeab36ae0092351c47cb8abaf4f70e92f91c9",
+      "tap_bundle_sha256": "c3560696ade90ae8ff83c0aeb06eeab36ae0092351c47cb8abaf4f70e92f91c9"
     },
     {
       "name": "code-review-cadu",
       "source_path": "plugins/code-review-cadu/skills/code-review-cadu/SKILL.md",
       "source_sha256": "30d655cc777d7664a5d1fada5c2b74eac5491f808f7aad930edbd56f19ebe8bf",
       "tap_sha256": "aebfb65cfe3f266e0028fe5541b843f13011552b0859cc1808f67034480744bd",
-      "adapted": true
+      "adapted": true,
+      "source_bundle_sha256": "759f53a476041bd151be72fa560e3d3b172fbf6e2c6a8d79aa4068c9cc7b119c",
+      "tap_bundle_sha256": "4d2d97e7421dd52ddc97c09503e214c004a984038abe6b5f8f4106d071c05c84"
     },
     {
       "name": "facilitador-reunioes",
       "source_path": "plugins/facilitador-reunioes/skills/facilitador-reunioes/SKILL.md",
       "source_sha256": "536a8fdb118e71abcd69188fd2171c82426bd02d0ffb6e3ac5859673ca53d575",
       "tap_sha256": "536a8fdb118e71abcd69188fd2171c82426bd02d0ffb6e3ac5859673ca53d575",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "b8efd428040380112815d9028a06e63b18422c965f94113d460c0cf81edb3533",
+      "tap_bundle_sha256": "b8efd428040380112815d9028a06e63b18422c965f94113d460c0cf81edb3533"
     },
     {
       "name": "grill-with-docs",
       "source_path": "plugins/grill-with-docs/skills/grill-with-docs/SKILL.md",
       "source_sha256": "b7ee787a5d981d7574921fd88b95781ba6b7d0bc4f8e0b4987aa402fafb5557c",
       "tap_sha256": "b7ee787a5d981d7574921fd88b95781ba6b7d0bc4f8e0b4987aa402fafb5557c",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "ceb514aa4e7d7e5987f6632e63cb796c0bc1b086fd1e69db16b38420f6b66c12",
+      "tap_bundle_sha256": "ceb514aa4e7d7e5987f6632e63cb796c0bc1b086fd1e69db16b38420f6b66c12"
     },
     {
       "name": "grillme-gestor",
       "source_path": "plugins/grillme-gestor/skills/grillme-gestor/SKILL.md",
       "source_sha256": "a6715f09ecd72abd23da35789904ee563e8fc5462383e8f71154e4e97f9608fd",
       "tap_sha256": "a6715f09ecd72abd23da35789904ee563e8fc5462383e8f71154e4e97f9608fd",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "03d6dc902a843f665608a0f8371dc106591666ae35f2610d627ccb6ddab9a40a",
+      "tap_bundle_sha256": "03d6dc902a843f665608a0f8371dc106591666ae35f2610d627ccb6ddab9a40a"
     },
     {
       "name": "grillme-langgraph",
       "source_path": "plugins/grillme-langgraph/skills/grillme-langgraph/SKILL.md",
       "source_sha256": "66371354b6ed07b74303346227b9811ab774eb272e30c6832bca70588bd4e7b9",
       "tap_sha256": "66371354b6ed07b74303346227b9811ab774eb272e30c6832bca70588bd4e7b9",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "514dadfd0b44669aa9e9d8560c97ec7e7e43eb76af66c9cdbe57af762d39285d",
+      "tap_bundle_sha256": "514dadfd0b44669aa9e9d8560c97ec7e7e43eb76af66c9cdbe57af762d39285d"
     },
     {
       "name": "langsmith-evals",
       "source_path": "plugins/langsmith-evals/skills/langsmith-evals/SKILL.md",
       "source_sha256": "7b8c5e1e524f16deacc3072c3ea7926ea2c296977f26f939d6e374d280cdd739",
       "tap_sha256": "629b1843978d8c12135ceec408cbefcbb826a0d98860adb087a3eff395e0098f",
-      "adapted": true
+      "adapted": true,
+      "source_bundle_sha256": "75f72fb9a5d995efce8ef60a08ccbc2533dfb24b4de8459379a3fb232ea108c7",
+      "tap_bundle_sha256": "9bcad775b58af22e4d5f71802b8c4a9ac07e5da036dfb5eeba1f994d33abd532"
     },
     {
       "name": "modelos-custo-beneficio",
       "source_path": "plugins/modelos-custo-beneficio/skills/modelos-custo-beneficio/SKILL.md",
       "source_sha256": "9154b5b7d85411130908297039a19340ec576c58e7ff31966f984df883e92191",
       "tap_sha256": "9154b5b7d85411130908297039a19340ec576c58e7ff31966f984df883e92191",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "31da289a516e741638d7882aface1b1a1d2a8cf269980508e062ab9a24045d6f",
+      "tap_bundle_sha256": "31da289a516e741638d7882aface1b1a1d2a8cf269980508e062ab9a24045d6f"
     },
     {
       "name": "prompt-only-agent",
       "source_path": "plugins/prompt-only-agent/skills/prompt-only-agent/SKILL.md",
       "source_sha256": "05e02ce1f86b96e944e72efb1cff3742afa68a94950a3c49a9258c934de70be0",
       "tap_sha256": "05e02ce1f86b96e944e72efb1cff3742afa68a94950a3c49a9258c934de70be0",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "e101341d04cd64ec593af476f30dcd273bb615cbbec87e1079b8703d0f888191",
+      "tap_bundle_sha256": "e101341d04cd64ec593af476f30dcd273bb615cbbec87e1079b8703d0f888191"
     },
     {
       "name": "qa-planner",
       "source_path": "plugins/qa-planner/skills/qa-planner/SKILL.md",
       "source_sha256": "cc5c3e152875498a77a6baa407adc33e591dc8dd6932ac04cfd6f106643b0026",
       "tap_sha256": "cc5c3e152875498a77a6baa407adc33e591dc8dd6932ac04cfd6f106643b0026",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "3aeeec5c46841c65043039ff39acc3294875296945f005de9ceb1a704daab5bd",
+      "tap_bundle_sha256": "3aeeec5c46841c65043039ff39acc3294875296945f005de9ceb1a704daab5bd"
     },
     {
       "name": "rag-kag-decision",
       "source_path": "plugins/rag-kag-decision/skills/rag-kag-decision/SKILL.md",
       "source_sha256": "1331fe07587f2af64405f6984974b9c9e4bdfb46775c88ccbd0281f1356d2454",
       "tap_sha256": "1331fe07587f2af64405f6984974b9c9e4bdfb46775c88ccbd0281f1356d2454",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "58d89b2a8f79d6bd281314f3f5604b15c46a92508b4e32cc7824425809d1d60d",
+      "tap_bundle_sha256": "58d89b2a8f79d6bd281314f3f5604b15c46a92508b4e32cc7824425809d1d60d"
     },
     {
       "name": "relatorio-gerencial",
       "source_path": "plugins/relatorio-gerencial/skills/relatorio-gerencial/SKILL.md",
       "source_sha256": "6ec4a99b4f97e3869c69f9e9325de31d19975e864d75cb48828778038b31a079",
       "tap_sha256": "ac4fbe3f2df186843d3971bbf875f643c872cf12b555f7698c7f56b60e84527a",
-      "adapted": true
+      "adapted": true,
+      "source_bundle_sha256": "21a726097057a6d834620b2fa3cba31ca93e3525de88548c7779f3f05ec93c20",
+      "tap_bundle_sha256": "8b2b16a43b6f093002818cff2fe7c62eb00e5e9def0115b915d8d01fa9f8bf7b"
     },
     {
       "name": "whatsapp-business-platform",
       "source_path": "plugins/whatsapp-business-platform/skills/whatsapp-business-platform/SKILL.md",
       "source_sha256": "0856b0a2f9bb22030dfcea25c37a4d1db32dc8f3b5f1fd76cd4c50cd0635321e",
       "tap_sha256": "0856b0a2f9bb22030dfcea25c37a4d1db32dc8f3b5f1fd76cd4c50cd0635321e",
-      "adapted": false
+      "adapted": false,
+      "source_bundle_sha256": "40a9373de8a2d0f27bde13df5bec23c95b0f7ddb9599f58ed63b1afa05e8e8c8",
+      "tap_bundle_sha256": "40a9373de8a2d0f27bde13df5bec23c95b0f7ddb9599f58ed63b1afa05e8e8c8"
     }
   ]
 }

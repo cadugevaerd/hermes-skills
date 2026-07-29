@@ -5,14 +5,13 @@ import argparse
 import json
 import os
 import subprocess
-import sys
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 import relatorio_config
 
-CONFIG_PATH = Path.home() / ".claude" / "relatorio-gerencial.json"
+CONFIG_PATH = relatorio_config.CONFIG_PATH
 DEFAULT_TIMEOUT = 30.0
 TERMINAL_STATES = {"done", "cancelled", "merged"}
 
@@ -22,39 +21,28 @@ def read_json(path: Path) -> dict[str, Any]:
 
 
 def _items_from_export(data: Any) -> list[dict[str, Any]]:
-    """Flatten only the v2 consolidated shapes; reject unknown/malformed data."""
-    if isinstance(data, list):
-        if not all(isinstance(item, dict) for item in data):
-            raise ValueError("data lista contem item invalido")
-        return list(data)
-    if not isinstance(data, dict):
-        raise ValueError("data deve ser lista ou objeto consolidado")
-    if "items" in data:
-        items = data["items"]
-        if not isinstance(items, list) or not all(isinstance(item, dict) for item in items):
-            raise ValueError("data.items invalido")
-        return list(items)
-    if "backlogs" in data:
-        backlogs = data["backlogs"]
-        if not isinstance(backlogs, list):
-            raise ValueError("data.backlogs invalido")
-        flattened: list[dict[str, Any]] = []
-        for backlog in backlogs:
-            if not isinstance(backlog, dict) or not isinstance(backlog.get("items"), list):
-                raise ValueError("backlog consolidado invalido")
-            code = backlog.get("code")
-            bound_path = backlog.get("bound_path")
-            for item in backlog["items"]:
-                if not isinstance(item, dict):
-                    raise ValueError("backlog.items contem item invalido")
-                enriched = dict(item)
-                if code is not None and "backlog_code" not in enriched:
-                    enriched["backlog_code"] = code
-                if bound_path is not None and "bound_path" not in enriched:
-                    enriched["bound_path"] = bound_path
-                flattened.append(enriched)
-        return flattened
-    raise ValueError("data consolidado sem items ou backlogs")
+    """Flatten the sole supported `export consolidated` shape, fail-closed otherwise."""
+    if not isinstance(data, dict) or "backlogs" not in data or "items" in data:
+        raise ValueError("data deve conter backlogs e nao pode conter items legado")
+    backlogs = data["backlogs"]
+    if not isinstance(backlogs, list):
+        raise ValueError("data.backlogs invalido")
+    flattened: list[dict[str, Any]] = []
+    for backlog in backlogs:
+        if not isinstance(backlog, dict) or not isinstance(backlog.get("items"), list):
+            raise ValueError("backlog consolidado invalido")
+        code = backlog.get("code")
+        bound_path = backlog.get("bound_path")
+        for item in backlog["items"]:
+            if not isinstance(item, dict):
+                raise ValueError("backlog.items contem item invalido")
+            enriched = dict(item)
+            if code is not None and "backlog_code" not in enriched:
+                enriched["backlog_code"] = code
+            if bound_path is not None and "bound_path" not in enriched:
+                enriched["bound_path"] = bound_path
+            flattened.append(enriched)
+    return flattened
 
 
 def normalize_item(item: dict[str, Any]) -> dict[str, Any]:
@@ -110,10 +98,7 @@ def collect(envelope: dict[str, Any], repo_filter: set[str] | None = None) -> tu
 
 def load_config(path: Path) -> dict[str, Any]:
     if not path.exists():
-        config = relatorio_config.default_config()
-        relatorio_config.save_config(path, config)
-        print(f"Configuracao criada automaticamente: {path}", file=sys.stderr)
-        return config
+        return relatorio_config.default_config()
     return read_json(path)
 
 

@@ -3,53 +3,24 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from datetime import date
 from pathlib import Path
 from typing import Any
 
-CONFIG_PATH = Path.home() / ".claude" / "relatorio-gerencial.json"
+def hermes_home() -> Path:
+    """Return the active profile root without depending on another agent runtime."""
+    return Path(os.environ.get("HERMES_HOME", Path.home() / ".hermes")).expanduser()
 
-DEFAULT_REPOS = [
-    {
-        "name": "masterai-agents-backend",
-        "path": "/home/caraujo/projetos/masterai-agents-backend",
-        "owner": "master-ai",
-        "enabled": True,
-        "backlog_path": ".specify/backlog.json",
-        "description": "Backend dos agentes MasterAI",
-    },
-    {
-        "name": "librechat-private",
-        "path": "/home/caraujo/projetos/librechat-private",
-        "owner": "master-ai",
-        "enabled": True,
-        "backlog_path": ".specify/backlog.json",
-        "description": "Projeto master-ai / LibreChat privado",
-    },
-    {
-        "name": "master-agents",
-        "path": "/home/caraujo/projetos/master-agents",
-        "owner": "master-ai",
-        "enabled": True,
-        "backlog_path": ".specify/backlog.json",
-        "description": "Repositorio master-agents",
-    },
-    {
-        "name": "proxy-cm-ai",
-        "path": "/home/caraujo/projetos/proxy-cm-ai",
-        "owner": "master-ai",
-        "enabled": True,
-        "backlog_path": ".specify/backlog.json",
-        "description": "Proxy CM AI",
-    },
-]
+
+CONFIG_PATH = hermes_home() / "relatorio-gerencial.json"
 
 
 def default_config() -> dict[str, Any]:
     return {
         "version": 1,
         "updated": date.today().isoformat(),
-        "repos": DEFAULT_REPOS,
+        "repos": [],
         "report": {
             "language": "pt-BR",
             "audience": "gerente",
@@ -93,7 +64,7 @@ def cmd_list(args: argparse.Namespace) -> None:
     config = load_config(Path(args.config).expanduser())
     for repo in config.get("repos", []):
         status = "on" if repo.get("enabled", True) else "off"
-        print(f"{status:3} {repo.get('name')} -> {repo.get('path')} ({repo.get('backlog_path', '.specify/backlog.json')})")
+        print(f"{status:3} {repo.get('name')} -> {repo.get('path')}")
 
 
 def cmd_add(args: argparse.Namespace) -> None:
@@ -105,7 +76,6 @@ def cmd_add(args: argparse.Namespace) -> None:
         "path": str(Path(args.path).expanduser()),
         "owner": args.owner,
         "enabled": not args.disabled,
-        "backlog_path": args.backlog_path,
         "description": args.description or args.name,
     }
     if idx is None:
@@ -139,11 +109,11 @@ def set_enabled(args: argparse.Namespace, enabled: bool) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Gerencia ~/.claude/relatorio-gerencial.json")
+    parser = argparse.ArgumentParser(description="Gerencia a configuracao profile-aware do relatorio gerencial")
     parser.add_argument("--config", default=str(CONFIG_PATH), help="Caminho do JSON de configuracao global")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p_init = sub.add_parser("init", help="Cria configuracao global com repositorio padrao")
+    p_init = sub.add_parser("init", help="Cria configuracao vazia para o perfil ativo")
     p_init.add_argument("--force", action="store_true", help="Sobrescreve configuracao existente")
     p_init.set_defaults(func=cmd_init)
 
@@ -153,8 +123,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_add = sub.add_parser("add", help="Adiciona ou atualiza repositorio")
     p_add.add_argument("--name", required=True)
     p_add.add_argument("--path", required=True)
-    p_add.add_argument("--owner", default="master-ai")
-    p_add.add_argument("--backlog-path", default=".specify/backlog.json")
+    p_add.add_argument("--owner", default="")
     p_add.add_argument("--description", default="")
     p_add.add_argument("--disabled", action="store_true")
     p_add.set_defaults(func=cmd_add)
