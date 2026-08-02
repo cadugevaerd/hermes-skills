@@ -3,11 +3,11 @@
   "source": {
     "codex": {
       "repo": "cadugevaerd/codex-skills",
-      "commit": "47f3f7f8c981be5022e3710ac0ef890e0e00c824"
+      "commit": "a6bff7895789ff4a7500cd3ae190c60f3f8b07d8"
     },
     "claude": {
       "repo": "cadugevaerd/claude-skills",
-      "commit": "f60f85091fcebc96aa46f5bfca4a3d017cd0eb5f"
+      "commit": "e47ae0b4f5cb734fd9a98809d704dc2cb8c45e8c"
     }
   },
   "skills": [
@@ -194,11 +194,11 @@
     {
       "name": "grill-with-docs",
       "source_path": "plugins/grill-with-docs/skills/grill-with-docs/SKILL.md",
-      "source_sha256": "b7ee787a5d981d7574921fd88b95781ba6b7d0bc4f8e0b4987aa402fafb5557c",
-      "tap_sha256": "b7ee787a5d981d7574921fd88b95781ba6b7d0bc4f8e0b4987aa402fafb5557c",
+      "source_sha256": "5c56f9c8e4abb7a32ea46194092db9954864290693061bf6ad022772561c1713",
+      "tap_sha256": "5c56f9c8e4abb7a32ea46194092db9954864290693061bf6ad022772561c1713",
       "adapted": false,
-      "source_bundle_sha256": "ceb514aa4e7d7e5987f6632e63cb796c0bc1b086fd1e69db16b38420f6b66c12",
-      "tap_bundle_sha256": "ceb514aa4e7d7e5987f6632e63cb796c0bc1b086fd1e69db16b38420f6b66c12"
+      "source_bundle_sha256": "9ce0cbe82cfa862fa7321f1fd381560e7a60e37a0d376d17883de94b812d0c92",
+      "tap_bundle_sha256": "9ce0cbe82cfa862fa7321f1fd381560e7a60e37a0d376d17883de94b812d0c92"
     },
     {
       "name": "grillme-gestor",
