@@ -3,11 +3,11 @@
   "source": {
     "codex": {
       "repo": "cadugevaerd/codex-skills",
-      "commit": "ae2edce257e2ae466c5d557e72142108bac1c455"
+      "commit": "94561ebe3ca80edfc0885b6109a700308a3ccfa3"
     },
     "claude": {
       "repo": "cadugevaerd/claude-skills",
-      "commit": "7c301525609109c861b49a85675a079de92f5b7d"
+      "commit": "5cc70d373c797e2ff40766d2ecbcb91d1b138268"
     }
   },
   "skills": [
@@ -197,8 +197,8 @@
       "source_sha256": "5c56f9c8e4abb7a32ea46194092db9954864290693061bf6ad022772561c1713",
       "tap_sha256": "5c56f9c8e4abb7a32ea46194092db9954864290693061bf6ad022772561c1713",
       "adapted": false,
-      "source_bundle_sha256": "9ce0cbe82cfa862fa7321f1fd381560e7a60e37a0d376d17883de94b812d0c92",
-      "tap_bundle_sha256": "9ce0cbe82cfa862fa7321f1fd381560e7a60e37a0d376d17883de94b812d0c92"
+      "source_bundle_sha256": "3727a767cbf6565ac9fd393296012c805686e28c7454af26bf45b4f29c747362",
+      "tap_bundle_sha256": "3727a767cbf6565ac9fd393296012c805686e28c7454af26bf45b4f29c747362"
     },
     {
       "name": "grillme-gestor",
