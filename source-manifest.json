@@ -3,11 +3,11 @@
   "source": {
     "codex": {
       "repo": "cadugevaerd/codex-skills",
-      "commit": "a6bff7895789ff4a7500cd3ae190c60f3f8b07d8"
+      "commit": "ae2edce257e2ae466c5d557e72142108bac1c455"
     },
     "claude": {
       "repo": "cadugevaerd/claude-skills",
-      "commit": "e47ae0b4f5cb734fd9a98809d704dc2cb8c45e8c"
+      "commit": "7c301525609109c861b49a85675a079de92f5b7d"
     }
   },
   "skills": [
