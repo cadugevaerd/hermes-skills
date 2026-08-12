@@ -49,13 +49,14 @@ O tap usa o layout oficial `skills/NOME/SKILL.md`; cada skill vira um slash comm
 - `modelos-custo-beneficio`
 - `prompt-only-agent`
 - `qa-planner`
+- `levantamento-requisitos`
 - `rag-kag-decision`
 - `relatorio-gerencial`
 - `whatsapp-business-platform`
 
 ## Paridade e adaptação
 
-- Fonte congelada: `codex-skills@47f3f7f` e `claude-skills@f60f850`.
+- Fonte de paridade será atualizada para os commits publicados de `levantamento-requisitos` em Codex e Claude.
 - As 30 skills de origem estavam byte a byte idênticas nesses commits.
 - `source-manifest.json` registra hashes de origem e hashes publicados no tap.
 - As adaptações são deliberadamente mínimas e estão limitadas a referências de runtime, bootstrap do `backlogctl`, delegação LangSmith, atribuição/link de revisão de código e configuração profile-aware do relatório gerencial.
