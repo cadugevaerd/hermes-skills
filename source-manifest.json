@@ -3,11 +3,11 @@
   "source": {
     "codex": {
       "repo": "cadugevaerd/codex-skills",
-      "commit": "94561ebe3ca80edfc0885b6109a700308a3ccfa3"
+      "commit": "0a9d437a64f851df1ea6c68be91a3b932d75bbc1"
     },
     "claude": {
       "repo": "cadugevaerd/claude-skills",
-      "commit": "5cc70d373c797e2ff40766d2ecbcb91d1b138268"
+      "commit": "91024a13052395255d1653bef1bc5c44289e1b43"
     }
   },
   "skills": [
@@ -280,6 +280,15 @@
       "adapted": false,
       "source_bundle_sha256": "40a9373de8a2d0f27bde13df5bec23c95b0f7ddb9599f58ed63b1afa05e8e8c8",
       "tap_bundle_sha256": "40a9373de8a2d0f27bde13df5bec23c95b0f7ddb9599f58ed63b1afa05e8e8c8"
+    },
+    {
+      "name": "levantamento-requisitos",
+      "source_path": "plugins/levantamento-requisitos/skills/levantamento-requisitos/SKILL.md",
+      "source_sha256": "736c341f55b30fac5031413a9ff160c5a2380e12f603a1bd58385b78f401f64b",
+      "tap_sha256": "736c341f55b30fac5031413a9ff160c5a2380e12f603a1bd58385b78f401f64b",
+      "adapted": false,
+      "source_bundle_sha256": "5b9cbc0626144c2cbd77a948dc98062435b6689ffab2312f00b5a6487e6cb949",
+      "tap_bundle_sha256": "5b9cbc0626144c2cbd77a948dc98062435b6689ffab2312f00b5a6487e6cb949"
     }
   ]
 }
